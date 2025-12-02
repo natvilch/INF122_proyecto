@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Na-Li Imports</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;700&display=swap" rel="stylesheet">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand">Na-Li Imports</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#acerca">Acerca de la empresa</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="productos.html">Catalogo de nuestros productos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="soporte.html">Soporte</a>
+        </li>
+      </ul>
+      <button class="btn btn-outline-success" type="button" onclick="window.location.href='Contacto.html'">Contáctanos</button>
+    </div>
+  </div>
+</nav>
+
+
+
+<!-- CARRUSEL -->
+<div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="img/Carrusel1.png" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+        <h2 class="title">Bienvenido a Na-Li Imports</h2>
+        <p class="subtitle">Calidad y seguridad en nuestras importaciones de producots asiaticos</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="img/Carrusel2.png" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+        <h2 class="title">Importamos lo que necesitas</h2>
+        <p class="subtitle">Visitanos en nuestra tienda o nosotros lo traemos hasta la puerta de tu casa</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="img/Carrusel3.png" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+        <h2 class="title">Productos de calidad</h2>
+        <p class="subtitle">Cotiza los productos ahora mismo</p>
+      </div>
+    </div>
+  </div>
+    <button class="carousel-control-prev inside-control" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next inside-control" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+
+</div>
+
+
+
+<!-- categorias -->
+<div class="category-strip">
+  <ul class="category-list">
+    <li class="category-item">
+      <div class="category-icon">
+        <span class="icon-placeholder">🏷️</span>
+      </div>
+      <span class="category-name">Ofertas</span>
+    </li>
+    <li class="category-item">
+      <div class="category-icon">
+        <span class="icon-placeholder">🧸</span>
+      </div>
+      <span class="category-name">Peluches y figuras</span>
+    </li>
+    <li class="category-item">
+      <div class="category-icon">
+        <span class="icon-placeholder">👗</span>
+      </div>
+      <span class="category-name">Ropa y accesorios</span>
+    </li>
+    <li class="category-item">
+      <div class="category-icon">
+        <span class="icon-placeholder">💄</span>
+      </div>
+      <span class="category-name">Maquillaje</span>
+    </li>
+    <li class="category-item">
+      <div class="category-icon">
+        <span class="icon-placeholder">🐾</span>
+      </div>
+      <span class="category-name">Mascotas</span>
+    </li>
+    <li class="category-item">
+      <div class="category-icon">
+        <span class="icon-placeholder">💻</span>
+      </div>
+      <span class="category-name">Tecnología</span>
+    </li>
+  </ul>
+</div>
+
+<section class="card-section">
+  <h2>Novedades de la semana</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="img/producto1.jpg" alt="Imagen de Producto 1" class="card-img">
+      <div class="card-body">
+        <h5 class="card-title">Falda Harajuku bolsillos</h5>
+        <p class="card-text">Falda con accesorios y bolsillos exteriores.</p>
+        <p class="card-price">200Bs</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="img/producto2.jpg" alt="Imagen de Producto 2" class="card-img">
+      <div class="card-body">
+        <h5 class="card-title">Haori Taiyo</h5>
+        <p class="card-text">Prenda tradicional Japonesa de teña suave y delicada con colores vibrantes.</p>
+        <p class="card-price">195Bs</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="img/producto3.jpg" alt="Imagen de Producto 3" class="card-img">
+      <div class="card-body">
+        <h5 class="card-title">Canguro con capucha Itachi Uchiha</h5>
+        <p class="card-text">El canguro esta hecho de algodon estampado, hay varias medidas</p>
+        <p class="card-price">217bs</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="img/producto4.jpg" alt="Imagen de Producto 4" class="card-img">
+      <div class="card-body">
+        <h5 class="card-title">Calcetines largos con rayas hasta la rodilla</h5>
+        <p class="card-text">Estan hechas de algodón y poliéster de longitud de 50cm</p>
+        <p class="card-price">52bs</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="img/producto5.avif" alt="Imagen de Producto 5" class="card-img">
+      <div class="card-body">
+        <h5 class="card-title">Mochis Daifuku</h5>
+        <p class="card-text">Mochis Daifuku de Crema de Tiramisú | Sin Gluten de 180g</p>
+        <p class="card-price">50Bs</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="img/producto6.avif" alt="Imagen de Producto 6" class="card-img">
+      <div class="card-body">
+        <h5 class="card-title">Fideos Ramen</h5>
+        <p class="card-text">Fideos Ramen de Miso Súper Picante | Receta de Sapporo 97g.</p>
+        <p class="card-price">18Bs</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="img/producto7.avif" alt="Imagen de Producto 7" class="card-img">
+      <div class="card-body">
+        <h5 class="card-title">Sake Blanco</h5>
+        <p class="card-text">Sake Blanco Tradicional, Nigori | 720 ml.</p>
+        <p class="card-price">201Bs</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="img/producto8.avif" alt="Imagen de Producto 8" class="card-img">
+      <div class="card-body">
+        <h5 class="card-title">Refresco Calpis</h5>
+        <p class="card-text">Refresco Calpis Yogur Isotónica con Vitaminas | Manzana y Pera 490 ml.</p>
+        <p class="card-price">17bs</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<div id="acerca">
+    <div class="container-sm p-5">
+        <h2>Acerca de la empresa</h2>
+        <br>
+        <div class="row justify-content-center align-items-center">
+            <div class="col-3 d-none d-md-block">
+                <img src="img/logo.png" class="imagenizquierda img-fluid" alt="logo">
+            </div>
+            <div class="col-9">
+                <div class="row justify-content-md-center">
+                  <br><br>
+                    <div class="col-p1">
+                        <div class="empresa text-white">
+                            <div class="row">
+                                <div class="col md-6">
+                                    <img src="img/Empresa1.png" class="w-100" alt="...">
+                                </div>
+                                <div class="col md-6">
+                                    <div class="empresa-body">
+                                        <h5 class="empresa-tittle">Empresa</h5>
+                                        <p class="empresa-text">Nos dedicamos a la importación y venta de productos asiáticos. Especializados en traer productos de moda y de alta demanda. Encargados de todo del proceso logístico, garantizando calidad y un servicio eficiente.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <br><br>
+                    <div class="col p-1">
+                        <div class="empresa text-white">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="empresa-body">
+                                        <h5 class="empresa-tittle">Misión</h5>
+                                        <p class="empresa-text">"Brindar a nuestros clientes productos de calidad y tendencias internacionales, acercando lo mejor del mundo al alcance de sus manos, con un servicio confiable y personalizado."</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <img src="img/Empresa2.png" class="w-100" alt="...">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <br><br>
+                <div class="row justify-content-md-center">
+                    <div class="col p-1">
+                        <div class="empresa text-white">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <img src="img/Empresa3.png" class="w-100" alt="...">
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="empresa-body">
+                                        <h5 class="empresa-tittle">Visión</h5>
+                                        <p class="empresa-text">"Ser la empresa líder en importaciones de productos innovadores y exclusivos, reconocida por su compromiso con la excelencia y la satisfacción del cliente."</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- SEPARADOR proveedores -->
+<div id="proveedores">
+    <div class="container">
+        <div class="row">
+            <h2>Nuestros proveedores por región</h2>
+        </div>
+        <div class="row row-cols-1 wor-cols-2 row-cols-sm-2 row-cols-md-4">
+            <div class="col-sm">
+                <img src="img/bandera1.webp" alt="" class="w-100 pais">
+                <br>
+                <div class="text-center"><span class="pais-name h5 p-2">China</span></div>
+            </div>
+            <div class="col-sm">
+                <img src="img/bandera2.svg" alt="" class="w-100 pais">
+                <br>
+                <div class="text-center"><span class="pais-name h5 p-2">Japon</span></div>
+            </div>
+            <div class="col-sm">
+                <img src="img/bandera3.png" alt="" class="w-100 pais">
+                <br>
+                <div class="text-center"><span class="pais-name h5 p-2">Tailandia</span></div>
+            </div>
+            <div class="col-sm">
+                <img src="img/bandera4.svg" alt="" class="w-100 pais">
+                <br>
+                <div class="text-center"><span class="pais-name h5 p-2">Corea del sur</span></div>
+            </div>
+        </div>
+        <div class="row py-5">
+        </div>
+    </div>
+    <div id="separator-proveedores-footer"></div>
+</div>
+
+
+ 
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-column">
+            <h4 class="column-title">Información de Contacto</h4>
+            
+            <div class="contact-item">
+                <i class="icon location-icon" title="Icono de Ubicación"></i>
+                <div class="contact-details">
+                    <p class="contact-label">Direccion:</p>
+                    <p>La Paz - Bolivia</p>
+                </div>
+            </div>
+            
+            <div class="contact-item">
+                <i class="icon phone-icon" title="Icono de Teléfono"></i>
+                <div class="contact-details">
+                    <p class="contact-label">Teléfono de Contacto:</p>
+                    <p>+591 72597414</p>
+                </div>
+            </div>
+            
+            <div class="contact-item">
+                <i class="icon email-icon" title="Icono de Correo"></i>
+                <div class="contact-details">
+                    <p class="contact-label">Correo electrónico:</p>
+                    <p>naliimports@gmail.com</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <h4 class="column-title">Métodos de pago</h4>
+            <div class="redes1 metodo">
+                <img src="img/iconopaypal.png" alt="Icono de PayPal" title="Pagar con PayPal">
+                <img src="img/iconovisa.png" alt="Icono de Visa" title="Pagar con Visa">
+                <img src="img/iconomastercard.png" alt="Icono de Mastercard" title="Pagar con Mastercard">
+            </div>
+        </div>
+        
+        <div class="footer-column">
+            <h4 class="column-title">Redes sociales</h4>
+            <div class="redes2 metodo">
+                <img src="img/iconoface.webp" alt="Icono de Facebook" title="Síguenos en Facebook">
+                <img src="img/iconoinstagram.png" alt="Icono de Instagram" title="Síguenos en Instagram">
+                <img src="img/iconotiktok.jpg" alt="Icono de TikTok" title="Síguenos en TikTok">
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2025 Na-Li Imports. Todos los derechos reservados.</p>
+    </div>
+</footer>
+
+
+
+
+
+
+
+<script src="js/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+<script src="js/bootstrap.min.js" integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/" crossorigin="anonymous"></script>
+<script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+</body>
+</html>
